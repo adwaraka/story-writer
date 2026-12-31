@@ -33,5 +33,16 @@
     "rough-passionate": "Intense and physically rough, with grabbing, pinning, and biting, while both partners are clearly willing and into it.",
     "roleplay": "Include roleplay: the characters adopt roles or personas and play them with commitment.",
     "possessive": "Include possessiveness and claiming language, framed as mutual and wanted."
+  },
+  "familyTags": {
+    "parent-child-instruct": "Parent teaching child: the parent passes on a practical skill through short, concrete instructions and small corrections. The child tries, slips, and tries again. Care shows in what the parent does, not in speeches.",
+    "parent-child-values": "Parent passing on values: a lesson about right and wrong comes out of a specific event or choice. Let the child question it, and let the parent be unsure of part of the answer.",
+    "parent-child-discipline": "Parent correcting child: firm, fair, and never cruel. Show what the child did, why it matters, and how the two find their way back to each other.",
+    "parent-child-comfort": "Parent comforting child: steady presence, simple words, and familiar routines after fear, hurt, or loss. The parent does not pretend everything is fine.",
+    "parent-child-protect": "Parent protecting child: the parent stays calm for the child's sake while the danger registers in small details. The child notices more than the parent thinks.",
+    "parent-child-play": "Parent and child at play: humor, invented games, and shared jokes that show how well they know each other.",
+    "parent-child-conflict": "Parent and child at odds: both want something reasonable and neither fully listens. Keep the love visible under the argument, and do not resolve it too neatly.",
+    "parent-child-quiet": "Quiet companionship: parent and child share a task or a journey with few words. Closeness comes through habit, gesture, and comfortable silence.",
+    "parent-child-role-reversal": "Role reversal: the child sees the parent tired, hurt, or wrong, and helps in a way that fits the child's age. The parent accepts it with some difficulty."
   }
 }
